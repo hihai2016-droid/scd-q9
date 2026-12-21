@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>主观认知下降自测量表（SCD-Q9）</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4f6;color:#303039;font:16px/1.75 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:760px;margin:auto;padding:32px 18px 60px}header,article,fieldset{background:white;border:1px solid #e6e5ea;border-radius:19px;margin:0 0 16px;padding:26px;min-width:0}header,article{background:linear-gradient(145deg,#f1edfc,white 52%);position:relative;overflow:hidden}svg{position:absolute;right:-18px;top:-12px;width:170px;color:#947bc8;opacity:.5}small{font-weight:650;letter-spacing:2px;color:#75579f}h1{font-size:clamp(22px,4vw,30px);line-height:1.4;margin:16px 0 3px;position:relative}h1 span{font-size:.76em;white-space:nowrap}p{color:#54545f}aside,footer{color:#666574;font-size:14px}hr{border:0;border-top:1px solid #e8e7ed;margin:20px 0}summary{display:flex;align-items:center;gap:10px;font-size:15px;margin-top:16px;color:#615377}nav{position:sticky;top:0;background:#f4f4f6;z-index:1;padding:12px 3px 15px;display:flex;align-items:center;gap:16px;font-size:14px;color:#585460}progress{flex:1;min-width:0;height:6px;appearance:none;border:0;background:#dedde5;border-radius:5px;overflow:hidden}progress::-webkit-progress-bar{background:#dedde5}progress::-webkit-progress-value{background:#9980cc}progress::-moz-progress-bar{background:#9980cc}
+fieldset{scroll-margin-top:70px}h3{font-size:18px;font-weight:600;line-height:1.6;margin:0 0 18px;display:flex;gap:12px}i{font:600 16px/1.8 system-ui;color:#8666b6}section{display:flex;gap:10px}label{flex:1;text-align:center;border:1px solid #e1e0e7;border-radius:12px;padding:12px 0;cursor:pointer;background:#fafafc}input{accent-color:#7854ac;width:18px;height:18px;vertical-align:-3px;margin:0 7px 0 0}label:has(:checked){background:#f1ebff;color:#5e408c;border-color:#997acb}button{font:600 17px/1.5 inherit;font-family:inherit;font-size:17px;background:#73569e;color:white;border:0;width:100%;padding:16px;border-radius:12px;cursor:pointer}footer{margin:26px 4px}strong{display:block;color:#7453a6;font-size:76px;line-height:1.4}strong span{font-size:18px;color:#706979}article{text-align:center;padding-top:48px}article p{text-align:left}article aside{margin:22px 0}h2{margin:4px 0 18px} @media(max-width:560px){main{padding:14px 12px 36px}header,fieldset,article{padding:20px 16px}svg{width:117px}section{gap:6px}h3{font-size:17px}aside{font-size:13px}}
+
+article{--ink:#206d59;--wash:#e5f6ef;background:linear-gradient(var(--wash),white 45%);padding-top:32px}
+article.attention{--ink:#895312;--wash:#fff1d9}
+article strong,article h2,article b{color:var(--ink)}
+article h2{outline:none;font-size:24px}
+article h2:before{content:"✓";display:inline-grid;place-items:center;border:2px solid currentColor;width:23px;height:23px;vertical-align:3px;font:700 17px/1 system-ui;border-radius:50%;margin-right:9px}
+article.attention h2:before{content:"!"}
+#copy p:first-child{background:var(--wash);padding:15px 16px;border-radius:12px;font-size:18px;line-height:1.7}
+#copy b{font-weight:750}
+</style>
+<main><div id="quiz"><header><svg viewBox="0 0 160 110" fill="none" stroke="currentColor" aria-hidden="true"></svg><small>记忆力自测</small>
+<h1>主观认知下降自测量表<span>（SCD-Q9）</span></h1><aside lang="en">Subjective Cognitive Decline Questionnaire-9</aside>
+<p>本量表由 Gifford 等人于2015年开发，首都医科大学宣武医院韩璎教授团队联合德国 Jessen 教授团队进行了中文版汉化及相关研究。</p>
+<hr><b>测评目的：</b>识别主观感受到的记忆力及认知功能变化<br><b>测评耗时：</b>约3–5分钟
+<summary>本问卷不会收集、保存个人信息，您的回答仅本人可见，请放心作答。</summary></header>
+<nav>已答 <output>0 / 9</output><progress max="9" value="0"></progress>全部必答</nav>
+<form autocomplete="off"><div id="items"></div><button>查看结果</button></form>
+<footer>参考文献<br>Gifford KA, et al. Development of a subjective cognitive decline questionnaire using item response theory: A pilot study. <em>Alzheimer's &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring</em>. 2015;1:429–439.</footer></div>
+<article hidden><small>SCD-Q9 · 自测结果</small><strong><output></output><span> / 9 分</span></strong><h2 tabindex="-1"></h2><div id="copy"></div><hr><aside>本问卷反映您自己感受到的记忆变化，不能诊断或排除阿尔茨海默病。</aside><button>重新测评</button></article></main>
+<script>
+const $=s=>document.querySelector(s),form=$('form'),result=$('article'),quiz=$('#quiz')
+for(let i=0;i<19;i++)$('svg').innerHTML+='<path d="M 0 '+(8+i*2)+' C 70 '+(125-i*5)+' 94 '+(-85+i*6)+' 170 '+(35+i*4)+'"/>'
+const questions=['您觉得自己的记忆力存在问题吗？','您在回想3–5天前与他人的谈话内容时，是否感到困难？','过去两年里，您是否察觉自己出现了记忆方面的问题？','您是否会忘记对自己有重要意义的日子，例如生日？','您是否会忘记平时经常使用的号码？','您是否容易忘记原本打算做的事情或准备说的话？','您是否会在到达商店后，忘记原本打算购买的物品？','与5年前相比，您觉得自己的记忆力变差了吗？','您是否越来越难以想起自己把东西放在了哪里？']
+$('#items').innerHTML=questions.map((q,i)=>{
+const freq=[3,4,6].includes(i)
+return '<fieldset aria-labelledby="t'+i+'"><h3 id="t'+i+'"><i>0'+(i+1)+'</i>'+q+'</h3><section>'+(freq?['从未','偶尔','经常']:['否','是']).map((v,j)=>'<label><input autocomplete="off" required type="radio" name="q'+i+'" value="'+(freq?j/2:j)+'">'+v+'</label>').join('')+'</section>'+(freq?'<aside style="margin-top:10px">偶尔为每周少于 1 次，经常为每周 1 次及以上。</aside>':'')+'</fieldset>'}).join('')
+function update(){const n=form.querySelectorAll(':checked').length;$('progress').value=n;$('nav output').textContent=n+' / 9'}
+function reset(){form.reset();update();result.hidden=true;quiz.hidden=false;$('strong output').textContent=$('h2').textContent=$('#copy').textContent='';scrollTo(0,0)}
+form.onchange=update
+form.onsubmit=e=>{e.preventDefault();const answers=Array.from(new FormData(form).values(),Number);if(answers.length!==9)return
+const score=answers.reduce((a,b)=>a+b,0),high=score>5
+$('strong output').textContent=score
+$('h2').textContent=high?'建议进一步评估':'持续关注脑健康'
+$('#copy').innerHTML=high?'<p>本次自测提示您<b>可能存在较明显的主观记忆下降表现。</b></p><p>睡眠不足、长期压力、情绪变化等多种因素均可能影响记忆力。</p><p>建议前往记忆门诊或神经内科，进一步了解自身认知功能状况。</p>':'<p>本次自测结果<b>未超过主观认知下降筛查界值</b>。</p><p>建议保持规律作息、均衡营养、适量运动及积极的社交活动。</p><p>如记忆力仍在持续下降，或家人发现明显变化，建议咨询专业医生。</p>'
+result.className=high?'attention':'positive';quiz.hidden=true;result.hidden=false;form.reset();$('h2').focus();scrollTo(0,0)}
+$('article button').onclick=reset
+history.scrollRestoration='manual';onpagehide=reset;onpageshow=reset
+</script></html>
